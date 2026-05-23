@@ -1,0 +1,17 @@
+Consider language:
+
+L = { aⁿbⁿ | n ≥ 1 }
+
+This represents equal request-response attack patterns.
+
+Assume L is regular.
+
+Take string:
+a^p b^p
+
+After pumping:
+a^(p+k) b^p
+
+Number of a and b become unequal.
+
+Therefore L is non-regular.
